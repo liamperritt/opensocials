@@ -47,6 +47,8 @@
 	<string></string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>We need access to save captured photos to your library.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>We need access to your microphone so you can record voice notes in messages.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>fetch</string>
