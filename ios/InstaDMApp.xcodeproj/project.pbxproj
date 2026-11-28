@@ -10,9 +10,9 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		2D01D77EBB8685ED6D6FDD17 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
-		C4E91A1C2F8A4B6C9D0E1F21 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E91A1B2F8A4B6C9D0E1F20 /* SceneDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		90BFA494E69FC55475EF4872 /* libPods-InstaDMApp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5D3430B0DA65B15D87ED33ED /* libPods-InstaDMApp.a */; };
+		C4E91A1C2F8A4B6C9D0E1F21 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E91A1B2F8A4B6C9D0E1F20 /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,8 +24,8 @@
 		4004AAEAC0C9A0775DF7D68D /* Pods-InstaDMApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InstaDMApp.debug.xcconfig"; path = "Target Support Files/Pods-InstaDMApp/Pods-InstaDMApp.debug.xcconfig"; sourceTree = "<group>"; };
 		5D3430B0DA65B15D87ED33ED /* libPods-InstaDMApp.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-InstaDMApp.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = InstaDMApp/AppDelegate.swift; sourceTree = "<group>"; };
-		C4E91A1B2F8A4B6C9D0E1F20 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = InstaDMApp/SceneDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = InstaDMApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		C4E91A1B2F8A4B6C9D0E1F20 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = InstaDMApp/SceneDelegate.swift; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -274,7 +274,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 28;
 				DEVELOPMENT_TEAM = KJ3UV26DLX;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = InstaDMApp/Info.plist;
@@ -309,7 +309,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 27;
+				CURRENT_PROJECT_VERSION = 28;
 				DEVELOPMENT_TEAM = KJ3UV26DLX;
 				INFOPLIST_FILE = InstaDMApp/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = OpenSocials;
