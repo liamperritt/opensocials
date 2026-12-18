@@ -74,7 +74,13 @@ const CONFIG: AppConfigMap = {
           "ifNotPreviousUrl": "https://www.instagram.com/direct/inbox/",
         },
       ],
-      "feed": [],
+      "feed": [
+        {
+          "when": "blocked",
+          "fromUrl": "https://www.instagram.com/?variant=home",
+          "toUrl": "https://www.instagram.com/direct/inbox/",
+        },
+      ],
       "explore": [
         {
           "when": "blocked",
